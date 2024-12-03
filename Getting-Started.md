@@ -1,5 +1,3 @@
-This is a guide for those who have been tasked with updating the tables in the GAP_PRODUCTS schema. 
-
 ## Install Software
 * If your current version of R is < 4.0 or if you do not have R and RStudio on your local machine, install R and R Studio using the Self Service Portal . To access the Self Service Portal: right-click the NOAA icon in the bottom right of your screen and then click on “Self Service Portal” (see below).
 * Set up your means of accessing Github from your local machine (Zack’s preference is through GitHub Desktop which can also be installed via the Self Service Portal)
